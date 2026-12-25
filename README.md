@@ -4,10 +4,11 @@ Free matching couple profile pictures via GitHub.
 
 ## 📦 Data
 
-[`ppcouple.json`](../couplepp.json) — each entry is a matching pair:
+[`src/couplepp.json`](./src/couplepp.json) — each entry is a matching pair:
 
 ```json
 {
+  "creator": "JawadTech",
   "number": "1",
   "male": "https://i.pinimg.com/xxx/.../male.jpg",
   "female": "https://i.pinimg.com/xxx/.../female.jpg"
@@ -17,7 +18,7 @@ Free matching couple profile pictures via GitHub.
 Base link:
 
 ```
-https://github.com/urjawadx/cpp/blob/main/src/couplepp.json
+https://raw.githubusercontent.com/urjawadx/cpp/refs/heads/main/src/couplepp.json
 ```
 
 ## 🚀 Fetch Random Pfp
@@ -27,7 +28,7 @@ import axios from 'axios';
 
 const fetchCouplePP = async () => {
     const { data } = await axios.get(
-        'https://raw.githubusercontent.com/urjawadx/cpp/main/ppcouple.json',
+        'https://raw.githubusercontent.com/urjawadx/cpp/refs/heads/main/src/couplepp.json',
         {
             headers: {
                 'User-Agent': 'Mozilla/5.0',
@@ -49,6 +50,7 @@ Pick a random entry and you get one matching pair.
 
 ```js
 {
+  creator: 'JawadTech',
   number: '1',
   male: 'https://i.pinimg.com/xxx/.jpg',
   female: 'https://i.pinimg.com/xxx.jpg'
