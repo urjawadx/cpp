@@ -4,7 +4,7 @@ Free matching couple profile pictures via GitHub.
 
 ## 📦 Data
 
-[`ppcouple.json`](.src/couplepp.json) — each entry is a matching pair:
+[`ppcouple.json`](../couplepp.json) — each entry is a matching pair:
 
 ```json
 {
