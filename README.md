@@ -4,7 +4,7 @@ Free matching couple profile pictures via GitHub.
 
 ## 📦 Data
 
-[`ppcouple.json`](./ppcouple.json) — each entry is a matching pair:
+[`ppcouple.json`](.src/couplepp.json) — each entry is a matching pair:
 
 ```json
 {
@@ -17,7 +17,7 @@ Free matching couple profile pictures via GitHub.
 Base link:
 
 ```
-https://raw.githubusercontent.com/urjawadx/cpp/main/ppcouple.json
+https://github.com/urjawadx/cpp/blob/main/src/couplepp.json
 ```
 
 ## 🚀 Fetch Random Pfp
