@@ -1,7 +1,6 @@
 # 💑 PP Couple API
 
-Free matching couple profile pictures via GitHub Raw CDN.
-No API key, no rate limits.
+Free matching couple profile pictures via GitHub.
 
 ## 📦 Data
 
